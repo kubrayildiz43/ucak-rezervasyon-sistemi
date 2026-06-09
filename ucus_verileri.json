@@ -1,0 +1,111 @@
+{
+    "yolcular": [
+        {
+            "ad": "Ahmet",
+            "soyad": "YILMAZ",
+            "tc": "12222222",
+            "yolcu_no": "3"
+        },
+        {
+            "ad": "Kübra",
+            "soyad": "YILDIZ",
+            "tc": "11111111",
+            "yolcu_no": "1"
+        },
+        {
+            "ad": "Ayşe",
+            "soyad": "YILMAZ",
+            "tc": "12222222",
+            "yolcu_no": "2"
+        },
+        {
+            "ad": "Ali",
+            "soyad": "ÇELİK",
+            "tc": "13333333",
+            "yolcu_no": "3"
+        },
+        {
+            "ad": "Gökhan",
+            "soyad": "YILDIZ",
+            "tc": "14444444",
+            "yolcu_no": "5"
+        },
+        {
+            "ad": "Ali",
+            "soyad": "KOÇ",
+            "tc": "18888888",
+            "yolcu_no": "9"
+        }
+    ],
+    "ucuslar": [
+        {
+            "kod": "TK2",
+            "kalkis": "15.00",
+            "varis": "17.00",
+            "tarih": "6.6.2026",
+            "guzergah": "Almanya-Amerika",
+            "koltuklar": {
+                "1": null,
+                "2": null,
+                "3": "2",
+                "4": null,
+                "5": null,
+                "6": null,
+                "7": null,
+                "8": null,
+                "9": null,
+                "10": null
+            }
+        },
+        {
+            "kod": "TK1",
+            "kalkis": "10.00",
+            "varis": "20.00",
+            "tarih": "5.6.2026",
+            "guzergah": "Kütahya-İstanbul",
+            "koltuklar": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": "1",
+                "6": null,
+                "7": null,
+                "8": null,
+                "9": null,
+                "10": null
+            }
+        },
+        {
+            "kod": "TK3",
+            "kalkis": "08.00",
+            "varis": "14.00",
+            "tarih": "4.5.2026",
+            "guzergah": "İstanbul-Amerika",
+            "koltuklar": {
+                "1": null,
+                "2": null,
+                "3": null,
+                "4": null,
+                "5": null,
+                "6": null,
+                "7": null,
+                "8": null,
+                "9": null,
+                "10": null
+            }
+        }
+    ],
+    "biletler": [
+        {
+            "yolcu_no": "1",
+            "ucus_kod": "TK1",
+            "koltuk_no": "5"
+        },
+        {
+            "yolcu_no": "2",
+            "ucus_kod": "TK2",
+            "koltuk_no": "3"
+        }
+    ]
+}
